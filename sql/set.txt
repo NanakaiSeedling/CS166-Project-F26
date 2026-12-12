@@ -1,0 +1,44 @@
+Oathkeeper;Increase melee damage by 50%. Additionally, melee attacks have a 20% chance to hit twice.
+Charm;Targets within 6 blocks of you take 10% more damage and are slowed by 35%.
+Olympic;+1 Block jump height. Take 25% less damage while in the air.
+Soothsayer;Weapon Right Clicks have a 2% chance to perform 1 random rune.
+Illuminated Prism;Repeated attacks from the same target deal 5% less damage, up to 80%.
+Inner Flame;Healing done to a target will damage nearby enemies around that target for 30% of the healing done.
+Moonveil;Increase your crit chance by 25% when you are under vanilla damage preventing effects.
+Voidcarver;Allies in an 8 block radius around you have their cooldowns tick down 50% faster.
+Gravemind;Kills have a 15% chance to summon an allied mob to fight for you for 30 seconds.
+Summoner;Your summoned mobs deal 50% more damage and have 50% more speed. Additionally, whenever you summon a mob it is guaranteed to be an Aspect.
+Crown of Thorns;Double the thorn damage cap. Additionally all thorns damage is increased by 50%.
+Obelisk;Increase the damage you deal against bosses by 30%. Additionally, take 15% less damage from boss attacks.
+Sanguineous;For every player that is above 75% health, deal 5% more damage.
+Infernal;Leave a trail of fire behind you for 3 seconds. Dealing damage equal to the mob’s current health every second for 3 seconds.
+Phoenix;For every mob on the field, increase your damage by 0.75%
+Ocean Light;For every mob on the field, increase your healing by 0.75%.
+Bulwark;Allies in a 6 block radius around you take 15% reduced damage. If they drop below 30% health the reduction is doubled.
+Omen;Increase your max health by 25%.
+Frostveil;Your attacks have a 15% chance to freeze enemies for 3 seconds. You deal 20% more damage against frozen enemies.
+Centurion;+12% Cooldown reduction on all abilities.
+Hand of the Corpse;Increase your energy per hit by 10.
+Ghostly;15% of all attacks are dodged. Additionally, for each attack dodged, increase your damage and healing by 0.25% for 8 seconds. (up to 20 stacks)
+Sharpshooter;Ranged primary attacks have a 1% chance to insta-kill their target. (Excluding bosses.)
+Omamori;Increase the duration of your ultimate ability by 3 seconds.
+Energize;For every 5 enemies killed, gain 30 energy. Additionally, abilities have a 10% chance to not expend energy.
+Overflow;Healing allies above 90% health converts excess healing into energy. (max 5 energy.)
+Transference;6% of healing you receive is redirected to the lowest ally instead.
+Pulse of Aeons;Every 10 heal instances, you emit a global pulse that heals all allies for 80 health.
+Spelunker;Increase your chance to find rare loot from all reward sources by 25%. Additionally, each enemy killed has a 2% chance to reward you with a spelunker chest, containing additional rewards.
+Synaptic Overload;Increase the effectiveness of your upgrades by 20%. Additionally gain 3 free ability upgrades.
+Ambulance;When an ally drops below 30% health, they start glowing and you gain 100% movement speed towards them. Additionally, increase your healing on that ally by 20%.
+Bellicose;For every 800 max health, increase your melee damage by 10%
+Encumber;Gain an extra charge on your blue skill.
+Genesis;When you fall below 20% health, charge up for 2 seconds to explode for 200% of your max health as damage. Has a cooldown of 30 seconds.
+Gold Digger;Gain 10% more insignia from all sources.
+Diabolical;10% chance to deal 30% more damage when hitting any target.
+Pillage;For every player below 75% health, you heal 8% more health.
+Decay;35% chance to inflict a random de-buff on enemies for 3 seconds when taking damage or dealing damage.
+Multiply;For every 100 max energy, increase your crit multiplier by 10%.
+Crossfire;Regenerate 20% more energy and deal 20% more damage when allies are not near you.
+Immutable Will;Deal 1% more damage for each 2% of missing health.
+True Purpose;All your attacks deal true damage. (except bosses) 
+Silent Execution;Attacking an enemy from behind causes your hits to deal 40% more damage
+Swift;For every 5% movement speed, increase the crit chance of your primary attack by 1%

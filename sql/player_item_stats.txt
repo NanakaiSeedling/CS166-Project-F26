@@ -1,0 +1,9 @@
+username;instance_id;set_name;slot;tier;stat_name;stat_value;stat_type
+Luc_is_cool;1;Voidcarver;Ring;Legendary;Damage;4;Bonus
+Luc_is_cool;1;Voidcarver;Ring;Legendary;Crit Chance;1;Bonus
+Luc_is_cool;1;Voidcarver;Ring;Legendary;Crit Multiplier;4;Bonus
+Luc_is_cool;1;Voidcarver;Ring;Legendary;Cooldown Reduction;2;Basic
+Alexred2522;2;Omamori;Tome;Legendary;Speed;2;Bonus
+Alexred2522;2;Omamori;Tome;Legendary;Healing;4;Bonus
+Alexred2522;2;Omamori;Tome;Legendary;Thorns;11;Bonus
+Alexred2522;2;Omamori;Tome;Legendary;Cooldown Reduction;2;Basic

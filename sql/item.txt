@@ -1,0 +1,122 @@
+1;Oathkeeper;Ring;Legendary
+1;Oathkeeper;Bracelet;Legendary
+1;Oathkeeper;Gloves;Legendary
+1;Oathkeeper;Ring;Legendary
+1;Oathkeeper;Bracelet;Legendary
+2;Charm;Ring;Legendary
+2;Charm;Bracelet;Legendary
+2;Charm;Tome;Legendary
+3;Olympic;Boots;Legendary
+4;Soothsayer;Ring;Legendary
+4;Soothsayer;Bracelet;Legendary
+4;Soothsayer;Tome;Legendary
+5;Illuminated Prism;Helmet;Legendary
+5;Illuminated Prism;Chestplate;Legendary
+5;Illuminated Prism;Leggings;Legendary
+5;Illuminated Prism;Gloves;Legendary
+5;Illuminated Prism;Boots;Legendary
+6;Inner Flame;Leggings;Legendary
+6;Inner Flame;Gloves;Legendary
+6;Inner Flame;Boots;Legendary
+7;Moonveil;Ring;Legendary
+7;Moonveil;Bracelet;Legendary
+7;Moonveil;Tome;Legendary
+8;Voidcarver;Ring;Legendary
+8;Voidcarver;Bracelet;Legendary
+8;Voidcarver;Tome;Legendary
+9;Gravemind;Ring;Legendary
+9;Gravemind;Bracelet;Legendary
+10;Summoner;Helmet;Legendary
+10;Summoner;Chestplate;Legendary
+10;Summoner;Leggings;Legendary
+10;Summoner;Boots;Legendary
+11;Crown of Thorns;Helmet;Legendary
+11;Crown of Thorns;Gloves;Legendary
+11;Crown of Thorns;Boots;Legendary
+12;Obelisk;Ring;Legendary
+12;Obelisk;Bracelet;Legendary
+12;Obelisk;Gloves;Legendary
+13;Sanguineous;Helmet;Legendary
+13;Sanguineous;Chestplate;Legendary
+13;Sanguineous;Leggings;Legendary
+13;Sanguineous;Gloves;Legendary
+13;Sanguineous;Boots;Legendary
+14;Infernal;Leggings;Legendary
+14;Infernal;Boots;Legendary
+15;Phoenix;Ring;Legendary
+15;Phoenix;Bracelet;Legendary
+15;Phoenix;Tome;Legendary
+16;Ocean Light;Chestplate;Legendary
+16;Ocean Light;Leggings;Legendary
+17;Bulwark;Helmet;Legendary
+17;Bulwark;Chestplate;Legendary
+17;Bulwark;Leggings;Legendary
+17;Bulwark;Gloves;Legendary
+17;Bulwark;Boots;Legendary
+18;Omen;Helmet;Legendary
+18;Omen;Chestplate;Legendary
+18;Omen;Leggings;Legendary
+18;Omen;Gloves;Legendary
+18;Omen;Boots;Legendary
+19;Frostveil;Gloves;Legendary
+19;Frostveil;Tome;Legendary
+20;Centurion;Ring;Legendary
+20;Centurion;Bracelet;Legendary
+20;Centurion;Tome;Legendary
+21;Hand of the Corpse;Tome;Legendary
+22;Ghostly;Helmet;Legendary
+22;Ghostly;Chestplate;Legendary
+22;Ghostly;Leggings;Legendary
+22;Ghostly;Gloves;Legendary
+22;Ghostly;Boots;Legendary
+23;Sharpshooter;Ring;Legendary
+23;Sharpshooter;Bracelet;Legendary
+24;Omamori;Tome;Legendary
+25;Energize;Ring;Legendary
+25;Energize;Bracelet;Legendary
+25;Energize;Tome;Legendary
+26;Overflow;Helmet;Legendary
+26;Overflow;Chestplate;Legendary
+26;Overflow;Leggings;Legendary
+26;Overflow;Gloves;Legendary
+26;Overflow;Boots;Legendary
+27;Transference;Ring;Legendary
+27;Transference;Bracelet;Legendary
+27;Transference;Tome;Legendary
+28;Pulse of Aeons;Ring;Legendary
+28;Pulse of Aeons;Bracelet;Legendary
+29;Spelunker;Helmet;Legendary
+29;Spelunker;Chestplate;Legendary
+29;Spelunker;Leggings;Legendary
+29;Spelunker;Gloves;Legendary
+29;Spelunker;Boots;Legendary
+30;Synaptic Overload;Helmet;Legendary
+30;Synaptic Overload;Chestplate;Legendary
+31;Ambulance;Helmet;Legendary
+31;Ambulance;Boots;Legendary
+32;Bellicose;Ring;Legendary
+32;Bellicose;Bracelet;Legendary
+32;Bellicose;Tome;Legendary
+33;Encumber;Tome;Legendary
+34;Genesis;Helmet;Legendary
+34;Genesis;Chestplate;Legendary
+34;Genesis;Leggings;Legendary
+34;Genesis;Boots;Legendary
+35;Gold Digger;Gloves;Legendary
+36;Diabolical;Gloves;Legendary
+37;Pillage;Helmet;Legendary
+37;Pillage;Chestplate;Legendary
+38;Decay;Chestplate;Legendary
+38;Decay;Leggings;Legendary
+39;Multiply;Helmet;Legendary
+39;Multiply;Boots;Legendary
+40;Crossfire;Leggings;Legendary
+40;Crossfire;Boots;Legendary
+41;Immutable Will;Tome;Legendary
+42;True Purpose;Gloves;Legendary
+42;True Purpose;Ring;Legendary
+43;Silent Execution;Ring;Legendary
+43;Silent Execution;Bracelet;Legendary
+44;Swift;Leggings;Legendary
+44;Swift;Boots;Legendary
+44;Swift;Gloves;Legendary

@@ -1,0 +1,5 @@
+username;gem_name;stat_name;stat_value;stat_type
+Alexred2522;Ruby Gem;Crit Chance;5;Bonus
+Alexred2522;Ruby Gem;Crit Multiplier;9;Bonus
+Alexred2522;Ruby Gem;Thorns;11;Bonus
+Alexred2522;Ruby Gem;Cooldown Reduction;2;Basic

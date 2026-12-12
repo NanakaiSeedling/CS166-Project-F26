@@ -1,0 +1,15 @@
+Health
+Health Regen
+Knockback Resistance
+Cooldown Reduction
+Skill Energy Cost
+Damage to Boss Enemies
+Speed
+Damage
+Healing
+Crit Chance
+Crit Multiplier
+Max Energy
+Energy per Hit
+Thorns
+Attack
